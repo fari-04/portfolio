@@ -18,12 +18,16 @@ body {
 
 header {
   background: var(--principal);
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.70), rgba(0, 0, 0, 0.70)),
+    url("img/fondo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
   color: white;
   text-align: center;
   padding: 3rem 1rem 1.5rem;
-  background-image: url("img/fondo.jpg");
-    background-size: cover;
-    background-position: center;
 }
 header h1 { margin: 0; font-size: 2.4rem; }
 header p { margin: 0.3rem 0 1.2rem; opacity: 0.9; }
